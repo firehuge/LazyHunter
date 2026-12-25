@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: LazyHunter
+## Notes: New-player Hunter companion for WoW Forever. /lh shows level-appropriate gear, weapons, ammo, talents, pets, and a live checklist.
+## Author: firehuge
+## Version: 0.2.0
+## SavedVariables: LazyHunterDB
+## IconTexture: Interface\Icons\Ability_Hunter_BeastCall
+## Category: Class
+## DefaultState: enabled
+## AllowLoadGameType: forever
+
+Data.lua
+Core.lua
+Scan.lua
+UI.lua
+Minimap.lua
+Slash.lua

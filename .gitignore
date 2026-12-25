@@ -1,0 +1,5 @@
+*.zip
+dist/
+.release/
+.DS_Store
+Thumbs.db
