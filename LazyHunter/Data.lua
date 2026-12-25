@@ -1,7 +1,7 @@
 local _, ns = ...
 
 ns.ADDON_NAME = "LazyHunter"
-ns.ADDON_VERSION = "0.2.0"
+ns.ADDON_VERSION = "0.2.1"
 ns.MAIL_SPELL_ID = 8737
 ns.HIT_CAP = 9
 
